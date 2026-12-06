@@ -77,7 +77,7 @@ export type CreateExpertResponse = z.infer<typeof CreateExpertResponseSchema>;
 export const ExecuteExpertInputSchema = z.object({
   expertId: z.string().min(1),
   task: z.string().min(1),
-  context: z.record(z.unknown()).optional(),
+  context: z.record(z.string(), z.unknown()).optional(),
 });
 
 export const ExecuteExpertResponseSchema = z.object({
